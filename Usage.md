@@ -8,7 +8,7 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 
 * _Framebuffer_ Specify the _Width_ and _Height_ of the framebuffer (window size)
 * _Mesh_ Supply a relative path to the mesh file to load
-* * _Scale_ Scale to supply to the mesh (a value of 1 means no scaling is applied)
++ _Scale_ Scale to supply to the mesh (a value of 1 means no scaling is applied)
 * _Camera_
 ** _Position_ Set the _X_, _Y_, and _Z_ of the camera position in 3D space. Note that the camera looks down the positive Z axis.
 ** _Lens_ Set the _FocalLength_ and _ApertureWidth_ of the lens
