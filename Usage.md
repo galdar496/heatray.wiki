@@ -38,8 +38,8 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 ### Depth of Field
 * _]_ increases aperture width
 * _[_ decrease aperture width
-* _p_ increase focal width
-* _o_ decrease focal width
+* _p_ increase focal length
+* _o_ decrease focal length
 
 ### Misc
 * _Enter_ save a screenshot to the current working directory titled _out.tiff_
