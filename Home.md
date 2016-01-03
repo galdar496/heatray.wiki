@@ -12,7 +12,6 @@ Heat Ray 2.0 is a ray tracer/photon mapper written entirely in C++ with an OpenG
 
 ## Images
 
-***
 ![](https://lh5.googleusercontent.com/-Yevjl1IPymM/U7hDdS-P-XI/AAAAAAAAHYA/q_Njt318LGw/s680/awesomePredator.tiff)
 ![](https://lh5.googleusercontent.com/-xDmJ2rR8Md8/U9vKydAlXYI/AAAAAAAAHmE/52RNCHUQxrE/s1024-no/badAssPredator.tiff)
 ![](https://lh3.googleusercontent.com/-TmyNwL7NA4w/U-WorscWnPI/AAAAAAAAHo4/xPsXdBZiqnM/s1024-no/fairy2.tiff)
