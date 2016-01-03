@@ -31,3 +31,8 @@ Heat Ray 2.0 is a ray tracer/photon mapper written entirely in C++ with an OpenG
 ## Notes
 
 Heat Ray 3.0 was written and developed under Mac OSX 10.9 and XCode 5 as well as Microsoft Windows 10 and VS2015. All libraries required to run the code are included in the repository.
+
+## Other Pages
+
+[Usage](https://github.com/galdar496/heatray/wiki/Usage)
+[Example Images](https://github.com/galdar496/heatray/wiki/Example-Images)
