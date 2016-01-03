@@ -34,5 +34,5 @@ Heat Ray 3.0 was written and developed under Mac OSX 10.9 and XCode 5 as well as
 
 ## Other Pages
 
-[Usage](https://github.com/galdar496/heatray/wiki/Usage)
-[Example Images](https://github.com/galdar496/heatray/wiki/Example-Images)
+* [Usage](https://github.com/galdar496/heatray/wiki/Usage)
+* [Example Images](https://github.com/galdar496/heatray/wiki/Example-Images)
