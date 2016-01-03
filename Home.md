@@ -38,10 +38,6 @@ Heat Ray 2.0 is a ray tracer/photon mapper written entirely in C++ with an OpenG
 * Simple material modeling via RLSL shaders
 * Take screenshots at anytime
 
-## Usage
-
-Move the camera using w, a, s, d, e, q, r, and f. To enable path tracing, press 'g'. At any time, press 'enter' to take a screenshot. The file will be saved to the same directory Heat Ray was ran from and be named "out.tiff". To adjust the depth of field, use ']' in increase the aperture width and '[' to decrease it. 'p' and 'o' increase and decrease the focal length of the lens, respectively.
-
 ## Notes
 
 Heat Ray 3.0 was written and developed under Mac OSX 10.9 and XCode 5 as well as Microsoft Windows 10 and VS2015. All libraries required to run the code are included in the repository.
