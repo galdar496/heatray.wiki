@@ -4,8 +4,6 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 
 `    Heatray.exe myNewConfig.xml`
 
-
-
 ## Controls
 ### Camera Movement
 * _W_ moves forward
@@ -31,3 +29,11 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 ### Misc
 * _Enter_ save a screenshot to the current working directory titled _out.tiff_
 * _Space_ saves the current scene config which can be used to recreate the scene in future _Heatray_ runs
+
+## Model Formats
+
+_Heatray_ currently only supports the OBJ model format. Additionally, _Heatray_ looks for the use of the word "_Light_" somewhere in one of the material present in the scene. If found, _Heatray_ will automatically turn that surface into a lightsource used to light the scene, e.g.
+
+`    newmtl MyAwesomeLight`
+
+Currently the code supports a maximum of five lights.
