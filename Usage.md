@@ -32,7 +32,7 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 
 ## Model Formats
 
-_Heatray_ currently only supports the OBJ model format. Additionally, _Heatray_ looks for the use of the word "_Light_" somewhere in one of the material present in the scene. If found, _Heatray_ will automatically turn that surface into a lightsource used to light the scene, e.g.
+_Heatray_ currently only supports the OBJ model format. Additionally, it looks for the use of the word "_Light_" somewhere in one of the material present in the scene. If found, _Heatray_ will automatically turn that surface into a lightsource used to light the scene, e.g.
 
 `    newmtl MyAwesomeLight`
 
