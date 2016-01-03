@@ -27,7 +27,7 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 * _D_ moves to the right
 * _E_ rotate to the right
 * _Q_ rotate to the left
-* _R_ rotate tup
+* _R_ rotate up
 * _F_ rotate down
 * _Z_ roll left
 * _C_ roll right
