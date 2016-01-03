@@ -25,12 +25,12 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 * _A_ moves to the left
 * _S_ moves backwards
 * _D_ moves to the right
-* _E_ pan to the right
-* _Q_ pan to the left
+* _E_ rotate to the right
+* _Q_ rotate to the left
 * _R_ rotate tup
 * _F_ rotate down
-* _Z_ rotate left
-* _C_ rotate right
+* _Z_ roll left
+* _C_ roll right
 
 ### Path Tracing
 * _G_ enables/disables global illumination
