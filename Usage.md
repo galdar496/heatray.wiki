@@ -51,4 +51,4 @@ _Heatray_ currently only supports the OBJ model format. Additionally, it looks f
 
 `    newmtl MyAwesomeLight`
 
-Currently the code supports a maximum of five lights.
+With any light source, Heatray will automatically convert the geometry into a point cloud which is used for lighting during rendering. Currently the code supports a maximum of five lights.
