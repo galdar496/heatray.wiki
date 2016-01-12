@@ -18,6 +18,9 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
   * _RaysPerPixel_ The number of rays to fire per-pixel before rendering has finished. Since _Heatray_ works in a one-ray per-pass manner, this determines how many passes are rendered.
   * DefaultGIOn If true, GI is enabled by default 
   * MaxRayDepth The maximum number of bounces for a ray before it is considered dead. _Heatray_ can kill a ray earlier that this value if the total energy of the ray has reached 0.
+* _Shader_
+   * _Ray_ Specify the ray ubershader to use for all materials in the scene.
+   * _Light_ Specify the light ubershader to use for all lights in the scene.
 
 ## Controls
 ### Camera Movement
