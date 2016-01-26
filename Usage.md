@@ -47,8 +47,8 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 ### Misc
 * _Enter_ save a screenshot to the current working directory titled _out.tiff_
 * _Space_ saves the current scene config which can be used to recreate the scene in future _Heatray_ runs
-* _k_ Increase the exposure compensation
-* _l_ Decrease the exposure compensation
+* _K_ Increase the exposure compensation
+* _L_ Decrease the exposure compensation
 
 ## Model Formats
 
