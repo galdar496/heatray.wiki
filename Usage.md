@@ -6,21 +6,24 @@ _Heatray_ comes with a default config file titled _defaultconfig.xml_. This file
 
 ### Config File Options
 
-* _Framebuffer_ Specify the _Width_ and _Height_ of the framebuffer (window size)
-* _Mesh_ Supply a relative path to the mesh file to load
-  * _Scale_ Scale to supply to the mesh (a value of 1 means no scaling is applied)
+The config file is organized into chunks of similar options:
+
+* _Mesh_
+   * _ModelPath_ Relative path to the model file to load (must be an OBJ file)
+   * _Scale_ Scale to supply to the mesh (a value of 1 means no scaling is applied)
 * _Camera_
-  * _Position_ Set the _X_, _Y_, and _Z_ of the camera position in 3D space. Note that the camera looks down the positive Z axis.
-  * _Lens_ Set the _FocalLength_ and _ApertureWidth_ of the lens
-  * _Orientation_ Specify the orientation (rotation) of the camera. This is supplied as a quaternion value and therefore exposes _X_, _Y_, _Z_, and _Angle_ as parameters.
-  * _Speed_ Scale the camera's _Movement_ and _Rotation_
-* _RenderSettings_ 
-  * _RaysPerPixel_ The number of rays to fire per-pixel before rendering has finished. Since _Heatray_ works in a one-ray per-pass manner, this determines how many passes are rendered.
-  * DefaultGIOn If true, GI is enabled by default 
-  * MaxRayDepth The maximum number of bounces for a ray before it is considered dead. _Heatray_ can kill a ray earlier that this value if the total energy of the ray has reached 0.
-* _Shader_
-   * _Ray_ Specify the ray ubershader to use for all materials in the scene.
-   * _Light_ Specify the light ubershader to use for all lights in the scene.
+   * _PositionX/Y/Z_ Set the _X_, _Y_, and _Z_ of the camera position in 3D space. Note that the camera looks down the positive Z axis.
+   * _OrientationX/Y/Z/Angle_ Specify the orientation (rotation) of the camera. This is supplied as a quaternion value and therefore exposes _X_, _Y_, _Z_, and _Angle_ as parameters.
+   * _MovementSpeed_ Scale the movement speed of the camera
+   * _RotationSpeed_ Scale the rotation speed of the camera
+   * _LensFocalLength_ Specify the focal length of the camera lens
+   * _ApertureRadius_ Specify the radius of the aperture of the camera opening
+* Render
+   * FramebufferWidth/Height Specify the width and height of the renderable framebuffer
+   * _RaysPerPixel_ The number of rays to fire per-pixel before rendering has finished. Since _Heatray_ works in a one-ray per-pass manner, this determines how many passes are rendered.
+   * _GIOn_ If true, GI is enabled (via pathtracing)
+   * _MaxRayDepth_ The maximum number of bounces for a ray before it is considered dead. _Heatray_ can kill a ray earlier that this value if the total energy of the ray has reached 0.
+   * _ExposureCompensation_ Exposure compensation to apply to the image (measured in stops).
 
 ## Controls
 ### Camera Movement
