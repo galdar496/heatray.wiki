@@ -18,7 +18,7 @@ The config file is organized into chunks of similar options:
    * _RotationSpeed_ Scale the rotation speed of the camera
    * _LensFocalLength_ Specify the focal length of the camera lens
    * _ApertureRadius_ Specify the radius of the aperture of the camera opening
-* Render
+* **_Render_**
    * FramebufferWidth/Height Specify the width and height of the renderable framebuffer
    * _RaysPerPixel_ The number of rays to fire per-pixel before rendering has finished. Since _Heatray_ works in a one-ray per-pass manner, this determines how many passes are rendered.
    * _GIOn_ If true, GI is enabled (via pathtracing)
