@@ -49,7 +49,7 @@ The config file is organized into chunks of similar options:
 
 ### Misc
 * _Enter_ save a screenshot to the current working directory titled _out.tiff_
-* _Space_ saves the current scene config which can be used to recreate the scene in future _Heatray_ runs
+* _Space_ saves the current scene config which can be used to recreate the scene in future _Heatray_ runs. This file will be called _scene.xml_ and will be saved to the same directory that _Heatray_ was ran from.
 * _K_ Increase the exposure compensation
 * _L_ Decrease the exposure compensation
 
