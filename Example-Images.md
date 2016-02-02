@@ -1,4 +1,4 @@
-![](https://github.com/galdar496/heatray/blob/master/ExampleImages/Chess.tiff)
+[[https://github.com/galdar496/heatray/blob/master/ExampleImages/Chess.tiff|alt=octocat]]
 ![](https://github.com/galdar496/heatray/blob/master/ExampleImages/Fairy.tiff)
 ![](https://github.com/galdar496/heatray/blob/master/ExampleImages/Lamp.tiff)
 ![](https://github.com/galdar496/heatray/blob/master/ExampleImages/Doom.tiff)
