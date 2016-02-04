@@ -10,4 +10,5 @@
 * OS X 10.9 or greater
 * Xcode 5 or greater
 
+## Notes
 _Heatray_ is a very processor-intensive application. The more cores/CPUs you have the better it will run.
