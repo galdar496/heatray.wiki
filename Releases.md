@@ -2,7 +2,7 @@
 
 **Note:** All releases are for Windows ONLY. For Mac, please check out the code and build it locally in order to run Heatray.
 
-Please make sure to check out the [Requirements](https://github.com/galdar496/heatray/wiki/Requirements) and [Usage](https://github.com/galdar496/heatray/wiki/Requirements) pages before downloading!
+Please make sure to check out the [Requirements](https://github.com/galdar496/heatray/wiki/Requirements) and [Usage](https://github.com/galdar496/heatray/wiki/Usage) pages before downloading!
 
 ## 3.0 Release
 
