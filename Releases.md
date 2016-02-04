@@ -7,6 +7,7 @@ Please make sure to check out the [Requirements](https://github.com/galdar496/he
 ## 3.0 Release
 
 [Direct Binary Link](https://drive.google.com/file/d/0B4Nl4EYCYuG5QlVRQV9KOTgwU1E/view?usp=sharing)
+
 [Source Link](https://github.com/galdar496/heatray/releases/tag/v3.0)
 ### Release notes:
 * Initial release of Heatray in non-code form.
