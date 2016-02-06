@@ -10,7 +10,6 @@ The config file is organized into chunks of similar options:
 
 * **_Mesh_**
    * **_ModelPath_** Relative path to the model file to load (must be an OBJ file)
-   * **_Scale_** Scale to supply to the mesh (a value of 1 means no scaling is applied)
 * **_Camera_**
    * **_PositionX/Y/Z_** Set the _X_, _Y_, and _Z_ of the camera position in 3D space. Note that the camera looks down the positive Z axis.
    * **_OrientationX/Y/Z/Angle_** Specify the orientation (rotation) of the camera. This is supplied as a quaternion value and therefore exposes _X_, _Y_, _Z_, and _Angle_ as parameters.
