@@ -55,7 +55,7 @@ The config file is organized into chunks of similar options:
 
 ## Model Formats
 
-_Heatray_ currently only supports the OBJ model format. Additionally, it looks for the use of the word "_Light_" somewhere in one of the materials present in the scene. If found, _Heatray_ will automatically turn that surface into a lightsource used to light the scene, e.g.
+_Heatray_ supports many model formats via [Assimp](http://www.assimp.org/). Please consult the Assimp documentation for a full list of supported formats. Additionally, _Heatray_ looks for the use of the word "_Light_" somewhere in one of the materials present in the scene. If found, it will automatically turn that surface into a lightsource used to light the scene, e.g.
 
 `    newmtl MyAwesomeLight`
 
