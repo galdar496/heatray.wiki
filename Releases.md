@@ -4,6 +4,19 @@
 
 Please make sure to check out the [Requirements](https://github.com/galdar496/heatray/wiki/Requirements) and [Usage](https://github.com/galdar496/heatray/wiki/Usage) pages before downloading!
 
+## 3.1 Release
+
+[Direct Binary Link](https://drive.google.com/file/d/0B4Nl4EYCYuG5cVo0RWpuN3lZMzQ/view?usp=sharing)
+
+### Release notes:
+* All meshes are now loaded and processed via Assimp
+   * Mesh optimizations for faster rendering
+   * Meshes are stored in an indexable format
+* Icon added to the Heatray window
+* Fixed issue with gamma during screenshot capture
+* Fixed crash while resizing the rendering window
+* Added a new batman model 
+
 ## 3.0 Release
 
 [Direct Binary Link](https://drive.google.com/file/d/0B4Nl4EYCYuG5QlVRQV9KOTgwU1E/view?usp=sharing)
