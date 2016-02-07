@@ -6,7 +6,7 @@ Please make sure to check out the [Requirements](https://github.com/galdar496/he
 
 ## 3.1 Release
 
-[Direct Binary Link](https://drive.google.com/file/d/0B4Nl4EYCYuG5cVo0RWpuN3lZMzQ/view?usp=sharing)
+[Direct Binary Link](https://drive.google.com/file/d/0B4Nl4EYCYuG5Qm81aUFHdFFaWFU/view?usp=sharing)
 
 ### Release notes:
 * All meshes are now loaded and processed via Assimp
