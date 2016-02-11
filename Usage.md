@@ -15,7 +15,7 @@ The config file is organized into chunks of similar options:
    * **_OrientationX/Y/Z/Angle_** Specify the orientation (rotation) of the camera. This is supplied as a quaternion value and therefore exposes _X_, _Y_, _Z_, and _Angle_ as parameters.
    * **_MovementSpeed_** Scale the movement speed of the camera
    * **_RotationSpeed_** Scale the rotation speed of the camera
-   * **_LensFocalLength_** Specify the focal length of the camera lens
+   * **_FocalDistance_** Specify the focal distance of the camera
    * **_ApertureRadius_** Specify the radius of the aperture of the camera opening
 * **_Render_**
    * **_FramebufferWidth/Height_** Specify the width and height of the renderable framebuffer
